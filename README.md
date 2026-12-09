@@ -49,7 +49,7 @@ question ─► bge-m3 (vecteur) ─► Chroma : 5 extraits les plus proches (2 
 - Pas d'évaluation chiffrée : 10 questions de test vérifiées à la main.
 
 ## Lancer le projet
-Prérequis : Python [3.13.11], [Ollama](https://ollama.com).
+Prérequis : Python 3.13, [Ollama](https://ollama.com).
 ```powershell
 ollama pull bge-m3
 ollama pull qwen3:8b
@@ -62,5 +62,5 @@ Les données sont incluses. Pour les retélécharger : `recup_fiches.py`, puis `
 (identifiants PISTE dans `.env`), puis `decoupe.py`.
 
 ## Sources des données
-- Fiches : Service-Public.gouv.fr / DILA, Licence Ouverte 2.0, récupérées le [DATE]
-- Loi n° 89-462 du 6 juillet 1989 : Légifrance / DILA, récupérée le [DATE]
+- Fiches : Service-Public.gouv.fr / DILA, Licence Ouverte 2.0, récupérées en septembre 2026
+- Loi n° 89-462 du 6 juillet 1989 : Légifrance / DILA, récupérée en septembre 2026
